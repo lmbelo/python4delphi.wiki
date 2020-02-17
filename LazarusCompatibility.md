@@ -10,9 +10,7 @@ The main parts of Python4Delphi are:
   1. WrapDelphi classes
 > Units that allow easy manipulation of standard GUI Delphi objects in Python scripts.
 
-All parts of Python4Delphi now work in FPC-Lazarus Win32.  A serious limitation when using Varpyth is that due to an FPC issue with variants (http://mantis.freepascal.org/view.php?id=20849) you will find that there are problems in converting Python Variants to native types and standard variants.
-
-As a work-around a new function VarPythonToVariant is introduced for FPC, so that you can write for example:
+All parts of Python4Delphi now work in FPC-Lazarus Win32.  A serious limitation when using Varpyth is that due to an FPC issue with variants (http://mantis.freepascal.org/view.php?id=20849) you will find that there are problems in converting Python Variants to native types and standard variants. As a work-around a new function VarPythonToVariant is introduced for FPC, so that you can write for example:
 
 `ShowMessage(VarPythonToVariant(SysModule.version))`
 instead of 
