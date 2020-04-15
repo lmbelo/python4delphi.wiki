@@ -5,7 +5,7 @@ Delphi raises an exception when floating operations result produce +/- infinity 
 Python for Delphi provides a procedure MaskFPUExceptions that can help resolve such issues. If you get errors when using python libraries you make want to take the following steps:
 
 - Set the PythonEngine AutoLoad property to False.
-- In your FormCreate event handler or in some other suitable place do:
+- In your FormCreate event handler of the main form or in some other suitable place do:
   - MaskFPUExceptions(True)
   - PythonEngine.LoadDLL
 

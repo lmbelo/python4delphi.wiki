@@ -20,11 +20,11 @@ When you install Python in Windows, you have the option to register it, either f
   - Set UseLastKnownVerion property to False
   - Set the DLLPath to the path where the DLL is located
   - Set the AutoLoad property to False
-  - In your FormCreate event of the MainForm or in another suitable place run the following assuming that PythonEngine is the name of the component
+  - In your FormCreate event handler of the MainForm or in another suitable place run the following assuming that PythonEngine is the name of the component
     - PythonEngine.SetPythonHome('your python installation directory')
     - PythonEngine.LoadDLL
 
-Notes:
+**Notes:**
 - 32-bit Delphi applications only work with 32-versions of Python and 64-bit Delphi applications only work with 64-bit versions of Python.
 - Anaconda distributions require that you call SetPythonHome even if they are registered.
 
