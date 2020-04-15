@@ -6,3 +6,8 @@ Python for Delphi (P4D) is a set of free components that wrap up the Python dll 
   * **Wrapping of Delphi objects for use in python scripts using RTTI (WrapDelphi.pas)**
 
 P4D makes it very easy to use python as a scripting language for Delphi applications.  It comes with an extensive range of demos and tutorials.
+
+
+Please see:
+- [How Python for Delphi Finds your Python distribution](FindingPython)
+- [Masking FPU Exceptions](MaskFPUExceptions)

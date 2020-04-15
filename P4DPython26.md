@@ -1,5 +1,8 @@
 # Using P4D with Python 2.6, 3.0 #
 
+***Note:  This appears to no longer be an issue with recent versions of Python.***  
+
+
 Python 2.6 and Python 3.0 rely on Microsoft C++ dynamic link libraries which are installed
 using Side by Side installation and are no longer placed in the Windows System32
 directory.
