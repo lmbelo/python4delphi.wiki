@@ -45,4 +45,31 @@ The PythonVersion unit can help to find and load the python version you want cor
   else 
 ```
 
+Here is the TPythonVersion.AssignTo procedure:
+``` pascal
+procedure TPythonVersion.AssignTo(PythonEngine: TPersistent);
+begin
+  if PythonEngine is TPythonEngine then
+  begin
+    TPythonEngine(PythonEngine).UseLastKnownVersion := False;
+    TPythonEngine(PythonEngine).RegVersion := SysVersion;
+    TPythonEngine(PythonEngine).DllName := DLLName;
+    TPythonEngine(PythonEngine).DllPath := DLLPath;
+    TPythonEngine(PythonEngine).APIVersion := ApiVersion;
+    if Is_venv then begin
+      TPythonEngine(PythonEngine).VenvPythonExe := PythonExecutable;
+      TPythonEngine(PythonEngine).SetPythonHome(DLLPath);
+    end else if not IsRegistered or Is_conda then
+      { 
+         Not sure why but PythonHome needs to be set even for
+         registered conda distributions
+         Note also that for conda distributions to work properly,
+         you need to add Format('%s;%0:s\Library\bin;', [Version.InstallPath]
+         to your Windows path if it is not there already.
+      }
+      TPythonEngine(PythonEngine).SetPythonHome(InstallPath);
+  end;
+end;
+
+
 See also: [Masking FPU Exceptions](MaskFPUExceptions)
