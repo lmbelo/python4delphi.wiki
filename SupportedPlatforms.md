@@ -38,7 +38,7 @@ ShowMessage(SysModule.version)
 ```
 which is possible under Delphi.
 
-The WrapDelphi units have also been ported and Demo31 for Lazarus is included in SVN and works fine.  The only limitation is that the directive {$METHODINFO} does not exist in FPC, i.e. RTTI information is not produced for methods, and you cannot easily wrap methods.  Of course it can be done with a bit of work as you can see in the Wrapxxxx units.  Also Extended RTTI is not supported under FPC.
+The WrapDelphi units have also been ported and Demo31 for Lazarus is included in SVN and works fine.  A limitation is that the directive {$METHODINFO} does not exist in FPC, i.e. RTTI information is not produced for methods, and you cannot easily wrap methods.  Of course it can be done with a bit of work as you can see in the Wrapxxxx units.  Also Extended RTTI is not supported under FPC.
 
-MacOSX and Linux compatibility has not been fullytested. Please test and if required submit a patch.
+MacOSX and Linux compatibility has not been fully tested. Please test and if required submit a patch.
 
