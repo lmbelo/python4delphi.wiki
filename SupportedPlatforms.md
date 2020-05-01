@@ -23,7 +23,7 @@ All the above parts of Python4Delphi are supported under the following platforms
 
 Only unicode versions of Delphi are supported (Delphi 2009 or later). WrapDephi uses extended RTTI if available.
 
-*Delphi Linux and MacOS support was generously sponsored by Laurence Liew from [AI Singapore](https://www.aisingapore.org).*
+***Delphi Linux and MacOS support was generously sponsored by Laurence Liew from [AI Singapore](https://www.aisingapore.org).***
 
 ## FPC ##
 
