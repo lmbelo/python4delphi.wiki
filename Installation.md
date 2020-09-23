@@ -10,9 +10,9 @@ steps:
   2. Start RAD Studio.
 
   3. Add the source subdirectory (e.g.,  D:\Components\P4D\Source) to the IDE's library 
-  path for targets you are planning to use.
+  path for the targets you are planning to use.
 
-  4. Open and install the Python4Delphi package specific to the IDE being used.  For Delphi Sydney and later it can be found in the Packages\Delphi\Delphi 10.4+ directory.  For earlier version use the package at in the Packages\Delphi\Delphi 10.3- directory.
+  4. Open and install the Python4Delphi package specific to the IDE being used.  For Delphi Sydney and later it can be found in the Packages\Delphi\Delphi 10.4+ directory.  For earlier versions use the package in the Packages\Delphi\Delphi 10.3- directory.
 
 *Note:  The package is Design & Runtime together.*
 
