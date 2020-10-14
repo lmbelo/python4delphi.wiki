@@ -1,4 +1,4 @@
-# Supported platforms #
+# Supported platforms 
 
 The main parts of Python4Delphi are:
 
@@ -12,20 +12,20 @@ Very high-level and convenient use of Python objects in Delphi using custom vari
 3. *WrapDelphi classes*  
 Units that allow easy manipulation of standard GUI and other Delphi objects in Python scripts.  
 
-## Delphi ##
+## Delphi & C++Builder 
 
 All the above parts of Python4Delphi are supported under the following platforms:
 
 - Windows 32 bits
 - Windows 64 bits
-- MacOS
+- MacOS (Delphi only)
 - Linux
 
 Only unicode versions of Delphi are supported (Delphi 2009 or later). WrapDephi uses extended RTTI if available.  Also note that, with the exception of TPythonGUIInputOutput which is Vcl dependent, the Python4Delphi components are non visual and can be used in Console, Vcl or Fmx projects.
 
 ***Delphi Linux and MacOS support was generously sponsored by Laurence Liew from [AI Singapore](https://www.aisingapore.org).***
 
-## FPC ##
+## FPC 
 
 All parts of Python4Delphi now work in FPC-Lazarus Win32 and Win64.  A serious limitation when using Varpyth is that due to an FPC issue with variants (http://mantis.freepascal.org/view.php?id=20849) you will find that there are problems in converting Python Variants to native types and standard variants. As a work-around a new function VarPythonToVariant is introduced for FPC, so that you can write for example:
 

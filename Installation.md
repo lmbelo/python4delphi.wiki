@@ -16,6 +16,10 @@ steps:
 
 *Note:  The package is Design & Runtime together.*
 
+## C++Builder
+
+See the [blog post](https://davidiontools.com/2020/10/13/using-python4delphi-with-cbuilder-vcl-applications/) by David Intersimone
+
 
 ## Lazarus (FPC)
 
