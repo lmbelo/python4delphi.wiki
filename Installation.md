@@ -5,6 +5,19 @@
 To install Python4Delphi into your Delphi IDE, take the following
 steps:
 
+> <b>For Delphi Sydney and later:</b>
+
+  1. Clone or download and unzip the Github repository into a directory (e.g., D:\Components\P4D). *Cloning is preferable*, since you can then easily update the code.
+
+  2. Start RAD Studio.
+
+  3. Add the source subdirectories (e.g.,  D:\Components\P4D\Source, D:\Components\P4D\Source\vcl and D:\Components\P4D\Source\fmx) to the IDE's library 
+  path for the targets you are planning to use.
+
+  4. Open and install the <b>dclPython</b>, <b>dclPythonVcl</b> and <b>dclPythonFmx</b> design-time packages. It can be found under Packages\Delphi\Delphi 10.4+ directory.
+
+> <b>For Delphi earlier versions:</b>
+
   1. Clone or download and unzip the Github repository into a directory (e.g., D:\Components\P4D). *Cloning is preferable*, since you can then easily update the code.
 
   2. Start RAD Studio.
@@ -12,9 +25,9 @@ steps:
   3. Add the source subdirectory (e.g.,  D:\Components\P4D\Source) to the IDE's library 
   path for the targets you are planning to use.
 
-  4. Open and install the Python4Delphi package specific to the IDE being used.  For Delphi Sydney and later it can be found in the Packages\Delphi\Delphi 10.4+ directory.  For earlier versions use the package in the Packages\Delphi\Delphi 10.3- directory.
+  4. Open and install the Python4Delphi package. It can be found under Packages\Delphi\Delphi 10.3- directory.
 
-*Note:  The package is Design & Runtime together.*
+*Note: For Delphi Sydney and later, packages are separated into run-time and design-time. For Delphi earlier versions, a single package is available as run-time and design-time.*
 
 ## C++Builder
 
