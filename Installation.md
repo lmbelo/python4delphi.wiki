@@ -22,7 +22,7 @@ steps:
 
   2. Start RAD Studio.
 
-  3. Add the source subdirectory (e.g.,  D:\Components\P4D\Source) to the IDE's library 
+  3. Add the source subdirectory (e.g.,  D:\Components\P4D\Source and D:\Components\P4D\Source\vcl) to the IDE's library 
   path for the targets you are planning to use.
 
   4. Open and install the Python4Delphi package. It can be found under Packages\Delphi\Delphi 10.3- directory.
