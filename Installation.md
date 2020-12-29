@@ -14,7 +14,7 @@ steps:
   3. Add the source subdirectories (e.g.,  D:\Components\P4D\Source, D:\Components\P4D\Source\vcl and D:\Components\P4D\Source\fmx) to the IDE's library 
   path for the targets you are planning to use.
 
-  4. Open and install the <b>dclPython</b>, <b>dclPythonVcl</b> and <b>dclPythonFmx</b> design-time packages. It can be found under Packages\Delphi\Delphi 10.4+ directory.
+  4. Open the "P4DComponentSuite" project group which can be found under Packages\Delphi\Delphi 10.4+ directory.  Then install the <b>dclPython</b>, <b>dclPythonVcl</b> and <b>dclPythonFmx</b> design-time packages.
 
 > <b>For Delphi earlier versions:</b>
 
