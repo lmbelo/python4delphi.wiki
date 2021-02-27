@@ -5,7 +5,7 @@
 To install Python4Delphi into your Delphi IDE, take the following
 steps:
 
-> <b>For Delphi Sydney and later:</b>
+- <b>For Delphi Sydney and later:</b>
 
   1. Clone or download and unzip the Github repository into a directory (e.g., D:\Components\P4D). *Cloning is preferable*, since you can then easily update the code.
 
@@ -16,7 +16,7 @@ steps:
 
   4. Open the "P4DComponentSuite" project group which can be found under Packages\Delphi\Delphi 10.4+ directory.  Then install the <b>dclPython</b>, <b>dclPythonVcl</b> and <b>dclPythonFmx</b> design-time packages.
 
-> <b>For Delphi earlier versions:</b>
+- <b>For Delphi earlier versions:</b>
 
   1. Clone or download and unzip the Github repository into a directory (e.g., D:\Components\P4D). *Cloning is preferable*, since you can then easily update the code.
 
