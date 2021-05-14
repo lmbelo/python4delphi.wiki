@@ -24,6 +24,10 @@ When you install Python in Windows, you have the option to register it, either f
   ``` pascal
     PythonEngine.SetPythonHome('your python installation directory')
   ```
+  - Add the following statement to your FormCreate handler:
+  ``` pascal
+    PythonEngine1.LoadDll;
+  ```
 
 **Notes:**
 - 32-bit Delphi applications only work with 32-versions of Python and 64-bit Delphi applications only work with 64-bit versions of Python.
