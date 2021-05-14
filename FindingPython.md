@@ -26,7 +26,7 @@ When you install Python in Windows, you have the option to register it, either f
   ```
   - Add the following statement to your FormCreate handler:
   ``` pascal
-    PythonEngine1.LoadDll;
+    PythonEngine.LoadDll;
   ```
 
 **Notes:**
