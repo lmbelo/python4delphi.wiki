@@ -4,7 +4,7 @@
 
 To install Python4Delphi into your Delphi IDE, take the following steps:
 
-- **Using [MultiInstaller](https://github.com/pyscripter/MultiInstaller) (Delphi Rio or later)**
+- **Using [MultiInstaller](https://github.com/pyscripter/MultiInstaller) (Delphi Sydney or later)**
   
   Read the instructions in the "Install" directotry.
 
