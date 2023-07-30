@@ -19,7 +19,11 @@ To install Python4Delphi into your Delphi IDE, take the following steps:
     3. Add the source subdirectories (e.g.,  D:\Components\P4D\Source, D:\Components\P4D\Source\vcl and D:\Components\P4D\Source\fmx) to the IDE's library 
     path for the targets you are planning to use.
 
-    4. Open the "P4DComponentSuite" project group which can be found under Packages\Delphi\Delphi 10.4+ directory.  Then install the **dclPython**, **dclPythonVcl** and **dclPythonFmx** design-time packages.
+    4. Open the "P4DComponentSuite" project group which can be found under Packages\Delphi\Delphi 10.4+ directory.  
+
+    5. In the Project dock window, right-click on the group project and from the context menu select "Build All".
+    
+    6. Then install the **dclPython**, **dclPythonVcl** and **dclPythonFmx** design-time packages.
 
   - **For Delphi earlier versions:**
 
