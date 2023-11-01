@@ -18,9 +18,9 @@ When PythonEngine loads the python DLL, the main thread holds the GIL.  Before y
     class procedure Py_Begin_Allow_Threads;
     class procedure Py_End_Allow_Threads;
 ```
-Py_Begin_Allow_Threads saves the thread state and releases the GIL, whilst Py_End_Allow_Threads tries to get hold of GIL and restore the previous thread state.  You should only call Py_Begin_Allow_Threads if you alread hold the GIL.  Otherwise a deadlock will occur.
+*Py_Begin_Allow_Threads* saves the thread state and releases the GIL, whilst *Py_End_Allow_Threads* tries to get hold of GIL and restore the previous thread state.  You should only call *Py_Begin_Allow_Threads* if you alread hold the GIL.  Otherwise a deadlock will occur.
 
-You should call Py_Begin_Block_Threads in your main thread, after the python DLL was loaded, for example in your FormCreate event handler.  Also you can call Py_Begin_Unblock_Threads when you are done executing python in threads.
+You should call *Py_Begin_Allow_Threads* in your main thread, after the python DLL was loaded, for example in your FormCreate event handler.  Also you can call *Py_End_Allow_Threads* when you are done executing python in threads.
 
 ## Running python code in Delphi threads (TPythonThread)
 
@@ -30,7 +30,7 @@ After releasing the GIL in the main thread, the steps required to run python cod
 2. Run python code
 3. Release the GIL
 
-*TPythonThread*, a subclass of Delphi's *TThread*, encpsulates the complexity related to the above steps. You need to subclass *TPythonThread* and overwrite the abstract method *ExecuteWithPython*. Then you create and run instances of this subclass in the same way you run other Delphi threads.
+*TPythonThread*, a subclass of Delphi's *TThread*, encpsulates the complexity related to the above steps. You need to subclass *TPythonThread* and overwrite the abstract method *ExecuteWithPython*. Then you create and run instances of this subclass in the same way you run other Delphi threads.  Demo 33, provides an example of how use *TPythonThread*.
 
 ### TPythonThread properties
 
@@ -40,7 +40,7 @@ The main property you need to know about is *ThreadExecMode*.  It can take one o
 2. emNewInterpreter
 3. emNewInterpreterOwnGIL (only available with Python 12)
 
-In most cases what you want is the default value.  emNewInterpreter creates a so called subinterpreter, which is an isolated environnment for running python code.  Variables and module imports from other threads are not available in the subinterpreter.  Finally, emNewInterpreterOwnGIL supports running python code in parallel, but it is only available in python 12 or later and has certain limitations, discussed [here](https://github.com/pyscripter/python4delphi/discussions/442). 
+In most cases what you want is the default value.  emNewInterpreter creates a so called subinterpreter, which is an isolated environnment for running python code.  Global variables and module imports from other threads are not available in the subinterpreter.  Finally, emNewInterpreterOwnGIL supports running python code in parallel, but it is only available in python 12 or later and has certain limitations discussed [here](https://github.com/pyscripter/python4delphi/discussions/442). 
 
 ## ThreadPythonExec
 
@@ -59,7 +59,7 @@ begin
   GetPythonEngine.ExecString(SomePythonScript);
 end);
 ```
-The optional *TerminateProc*, if provided it is executed in the main thread when the thread finishes using *TThread.Queue*.  This is useful, if say you want to update your GUI when the thread exits.  The ThreadExecMode parameter was explained above.  If WaitToFinish is True, your main thread blocks until the thread finishes.  This beats the objective of running python code in threads though.
+The optional *TerminateProc*, if provided it is executed in the main thread when the thread finishes using *TThread.Queue*.  This is useful, if say you want to update your GUI when the thread exits.  The ThreadExecMode parameter has been explained above.  If WaitToFinish is True, blocks the main thread until the python thread finishes.  This beats the objective of running python code in threads though.
 
 ##  Running python code in Tasks or other threads including the main thread
 
