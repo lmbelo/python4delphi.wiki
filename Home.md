@@ -16,6 +16,7 @@ P4D makes it very easy to use python as a scripting language for Delphi applicat
 - [Supported Platforms](SupportedPlatforms)
 - [How Python for Delphi finds your Python distribution](FindingPython)
 - [Masking FPU Exceptions](MaskFPUExceptions)
+- [Running python code in threads](PythonThreads)
 
 ### Learn about Python for Delphi
 - [Tutorials](https://github.com/pyscripter/python4delphi/tree/master/Tutorials) 
