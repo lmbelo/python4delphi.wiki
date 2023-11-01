@@ -44,7 +44,7 @@ In most cases what you want is the default value.  emNewInterpreter creates a so
 
 ## ThreadPythonExec
 
-Instead of subclassing TPythonThread and overwriting its *ExecuteWithPython* method, you can use the newly introduced *ThreadPythonExec* function, which takes anonymous methods as arguments.  Its signature is:
+Instead of subclassing *TPythonThread* and overwriting its *ExecuteWithPython* method, you can use the newly introduced *ThreadPythonExec* function, which is a wrapper around *TPythonThread* that takes anonymous methods as arguments.  Its signature is:
 
 ```pascal
 procedure ThreadPythonExec(ExecuteProc : TProc; TerminateProc : TProc = nil;
@@ -59,7 +59,7 @@ begin
   GetPythonEngine.ExecString(SomePythonScript);
 end);
 ```
-The optional *TerminateProc*, if provided it is executed in the main thread when the thread finishes using *TThread.Queue*.  This is useful, if say you want to update your GUI when the thread exits.  The ThreadExecMode parameter has been explained above.  If WaitToFinish is True, blocks the main thread until the python thread finishes.  This beats the objective of running python code in threads though.
+The optional *TerminateProc*, if provided it is executed in the main thread when the thread finishes using *TThread.Queue*.  This is useful, if say you want to update your GUI when the thread exits.  The *ThreadExecMode* parameter has been explained above.  If *WaitToFinish* is True, blocks the main thread until the python thread finishes.  This beats the objective of running python code in threads though.
 
 ##  Running python code in Tasks or other threads including the main thread
 
