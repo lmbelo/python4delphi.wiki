@@ -75,7 +75,7 @@ The newly introduced function *SafePyEngine* simplifies the above steps.  This i
 Task := TTask.Create(
 procedure
 var
-  Py: IPyEngineAndGIL;
+  Py: IPyEngineAndGIL;  
 begin
   Py := SafePyEngine;
   Py.Engine.ExecString(SomePythonScript);
@@ -94,14 +94,15 @@ procedure
 var
   Py: IPyEngineAndGIL;
 begin
-  Py := SafePyEngine;
+  Py := SafePyEngine; // Gets the GIL which is automatically released at the end of the procedure.
   while not TThread.Current.Terminated do
   begin
+    // Run some python code 
     TPythonThread.Py_Begin_Allow_Threads; // Release the GIL
     // Issue an HTTP Request and wait for the response
     // Other threads can run python code
     TPythonThread.Py_End_Allow_Threads; // Acquire the GIL
-    // Run some python code
+    // Run some more python code
   end;
 end);
 Thread.Start;
