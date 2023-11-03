@@ -103,6 +103,10 @@ begin
     // Other threads can run python code
     TPythonThread.Py_End_Allow_Threads; // Acquire the GIL
     // Run some more python code
+    TPythonThread.Py_Begin_Allow_Threads; // Release the GIL
+    // Call TThread.Synchronize to update the GUI
+    // Other threads can run python code
+    TPythonThread.Py_End_Allow_Threads; // Acquire the GIL
   end;
 end);
 Thread.Start;
