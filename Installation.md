@@ -32,7 +32,7 @@ To install Python4Delphi into your Delphi IDE, take the following steps:
     2. Start RAD Studio.
 
     3. Add the source subdirectory (e.g.,  D:\Components\P4D\Source and D:\Components\P4D\Source\vcl) to the IDE's library 
-    path for the targets you are planning to use.
+    path for the targets you are planning to use.  _(If you get the Error E2010 incompatible types'System.TArray<System.string>' and 'Set', then replace "TArray<string> = [ ]" with TArray<string> = nil in the WrapDelphi.pas Expose procedures)_
 
     4. Open and install the Python4Delphi package. It can be found under Packages\Delphi\Delphi 10.3- directory.
 
